@@ -11,6 +11,10 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  nitro: {
+    preset: 'github-pages'
+  },
+
   routeRules: {
     '/': { prerender: true }
   },
